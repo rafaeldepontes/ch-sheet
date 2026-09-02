@@ -1,0 +1,37 @@
+.trackGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
+}
+
+.trackFields {
+  padding: 9px;
+  border: 1px solid #ded8d0;
+  border-radius: 6px;
+  background: #fcfbfa;
+}
+
+.trackFields > b {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.45px;
+}
+
+.trackFields label {
+  display: inline-block;
+  width: calc(50% - 3px);
+  margin-right: 6px;
+}
+
+.trackFields label:last-of-type {
+  margin-right: 0;
+}
+
+.resourceSubtitle {
+  margin: 16px 0 9px;
+  font-size: 10px;
+  letter-spacing: 0.45px;
+  text-transform: uppercase;
+}

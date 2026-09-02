@@ -1,0 +1,65 @@
+.field {
+  display: block;
+  margin-bottom: 9px;
+}
+
+.field span {
+  display: block;
+  color: #776f6a;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.45px;
+  margin: 0 0 4px;
+}
+
+.field input {
+  width: 100%;
+  border: 1px solid #ded8d0;
+  background: #fcfbfa;
+  border-radius: 5px;
+  padding: 8px 9px;
+  font-size: 12px;
+  color: #272123;
+  outline-color: #b9533c;
+}
+
+.field textarea,
+.field select {
+  width: 100%;
+  border: 1px solid #ded8d0;
+  background: #fcfbfa;
+  border-radius: 5px;
+  padding: 8px 9px;
+  font-size: 12px;
+  color: #272123;
+  outline-color: #b9533c;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.numberInputWrap {
+  position: relative;
+}
+
+.numberInputWrap input {
+  padding-right: 38px;
+}
+
+.incrementStat {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border-radius: 50%;
+  background: #b9533c;
+  color: #fff;
+  font-size: 9px;
+}

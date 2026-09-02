@@ -1,0 +1,17 @@
+.section {
+  margin: 0 0 21px;
+}
+
+.section h2 {
+  margin: 0 0 10px;
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  text-transform: uppercase;
+}
+
+.section h2 svg {
+  color: #b9533c;
+}

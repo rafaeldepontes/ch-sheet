@@ -1,0 +1,98 @@
+.topbar {
+  min-height: 74px;
+  padding: 0 5vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #181516;
+  color: #fff;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand svg {
+  color: #f3a13b;
+}
+
+.brand strong {
+  display: block;
+  letter-spacing: -0.8px;
+  font-size: 17px;
+}
+
+.brand small {
+  color: #aaa;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.3px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ghost {
+  background: #343031;
+  color: #fff;
+}
+
+.printBtn {
+  background: #f3a13b;
+  color: #23190e;
+}
+
+.shell {
+  display: grid;
+  grid-template-columns: minmax(330px, 430px) minmax(530px, 1fr);
+  max-width: 1510px;
+  margin: auto;
+  padding: 28px clamp(18px, 4vw, 65px) 55px;
+  gap: 42px;
+  align-items: start;
+}
+
+@media (max-width: 1000px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .topbar {
+    padding: 13px 18px;
+    align-items: flex-start;
+    gap: 13px;
+    flex-direction: column;
+  }
+
+  .actions {
+    width: 100%;
+  }
+
+  .actions button {
+    flex: 1;
+    justify-content: center;
+    padding: 8px 5px;
+  }
+
+  .shell {
+    padding: 18px 12px;
+  }
+}
+
+@media print {
+  .topbar {
+    display: none;
+  }
+
+  .shell {
+    display: block;
+    padding: 0;
+  }
+}

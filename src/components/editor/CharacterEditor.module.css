@@ -1,0 +1,64 @@
+.editor {
+  background: #fff;
+  border: 1px solid #dfd8cf;
+  border-radius: 12px;
+  padding: 21px;
+  box-shadow: 0 12px 35px #6a594416;
+}
+
+.intro {
+  padding: 3px 0 19px;
+  border-bottom: 1px solid #eee9e2;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.intro svg {
+  color: #b9533c;
+}
+
+.intro p {
+  font-weight: 800;
+  margin: 0;
+  font-size: 15px;
+}
+
+.intro small {
+  color: #7b7370;
+  font-size: 11px;
+}
+
+.editorTabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  margin: 0 0 19px;
+}
+
+.editorTabs button {
+  justify-content: center;
+  padding: 8px 4px;
+  background: #eee9e2;
+  color: #776f6a;
+}
+
+.editorTabs .active {
+  background: #b9533c;
+  color: white;
+}
+
+@media (max-width: 1000px) {
+  .editor {
+    max-width: 680px;
+    width: 100%;
+    justify-self: center;
+  }
+}
+
+@media print {
+  .editor {
+    display: none;
+  }
+}
